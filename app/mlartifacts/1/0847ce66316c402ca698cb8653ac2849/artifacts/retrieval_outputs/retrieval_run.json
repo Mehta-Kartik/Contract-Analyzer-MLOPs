@@ -1,0 +1,38 @@
+{
+  "query": "Explain clause 1",
+  "normalized_query": "Explain clause 1",
+  "contract_name": "loan-agreement-with-bank.docx",
+  "collection_name": "loan-agreement-with-bank_clauses",
+  "retrieval_mode": "exact_clause_plus_similar",
+  "retrieval_latency_sec": 1.4824114000075497,
+  "generation_latency_sec": 0.5336431000032462,
+  "total_query_latency_sec": 2.016054500010796,
+  "retrieved_clause_ids": [
+    "1"
+  ],
+  "expected_clause_ids": null,
+  "sources": [
+    {
+      "source_id": 1,
+      "id": "loan-agreement-with-bank.docx::clause::1",
+      "clause_number": "1",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": null
+    }
+  ],
+  "matches": [
+    {
+      "id": "loan-agreement-with-bank.docx::clause::1",
+      "document": "The bank shall adjust the borrower from time to time against his said business by overdraft as and when needed by the borrower up to a maximum limit of Rupees ………………....... only including all interest and other charges, but nevertheless the liability of borrower shall not be recessed to above maximum amount, if borrowings including interest and other costs, charges and expenditures exceed the aforesaid consented limit.",
+      "distance": null,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "1",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    }
+  ],
+  "answer": "As per Clause 1, the bank shall provide the borrower with an overdraft facility up to a maximum limit of Rupees ………………....... only, including all interest and other charges. However, the borrower's liability will not exceed this maximum amount, even if the borrowings, including interest and other costs, exceed this limit."
+}

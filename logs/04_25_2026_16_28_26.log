@@ -1,0 +1,28 @@
+[2026-04-25 16:28:28,890] 149 tensorflow - WARNING - From C:\Users\Jay\anaconda3\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+[2026-04-25 16:29:37,833] 49 root - INFO - Data ingestion pipeline started.
+[2026-04-25 16:30:10,621] 49 root - INFO - Data ingestion pipeline started.
+[2026-04-25 16:30:12,790] 67 root - INFO - Step 1: Clause parsing started.
+[2026-04-25 16:30:12,790] 224 root - INFO - Starting clause parsing.
+[2026-04-25 16:30:12,790] 225 root - INFO - Input file: data\raw\loan-agreement-with-bank.docx
+[2026-04-25 16:30:12,814] 234 root - INFO - Extracted 16 raw non-empty paragraphs from document.
+[2026-04-25 16:30:12,815] 238 root - INFO - Agreement heading detected: LOAN AGREEMENT WITH BANK
+[2026-04-25 16:30:12,819] 243 root - INFO - Built 27 logical lines after sentence splitting and joining.
+[2026-04-25 16:30:12,821] 252 root - INFO - Stop marker encountered: 'IN WITNESS WHEREOF, the parties have set their hands this _________ day of __________.'. Stopping parse.
+[2026-04-25 16:30:12,825] 307 root - INFO - Saved 6 clauses to data\parsed\loan-agreement-with-bank_clauses.json
+[2026-04-25 16:30:12,825] 308 root - INFO - Source file recorded: loan-agreement-with-bank.docx
+[2026-04-25 16:30:12,825] 76 root - INFO - Step 1: Clause parsing completed.
+[2026-04-25 16:30:12,826] 82 root - INFO - Step 2: ChromaDB ingestion started.
+[2026-04-25 16:30:12,826] 88 root - INFO - Starting ChromaDB ingestion.
+[2026-04-25 16:30:12,826] 89 root - INFO - JSON source: data\parsed\loan-agreement-with-bank_clauses.json
+[2026-04-25 16:30:12,826] 90 root - INFO - ChromaDB directory: vectorstore\loan-agreement-with-bank
+[2026-04-25 16:30:12,826] 91 root - INFO - Collection name: loan-agreement-with-bank_clauses
+[2026-04-25 16:30:15,731] 127 root - INFO - Inserted 7 records into collection 'loan-agreement-with-bank_clauses'.
+[2026-04-25 16:30:15,732] 128 root - INFO - ChromaDB stored at: vectorstore\loan-agreement-with-bank
+[2026-04-25 16:30:15,732] 93 root - INFO - Step 2: ChromaDB ingestion completed.
+[2026-04-25 16:30:15,878] 116 root - INFO - Data ingestion pipeline completed successfully.
+[2026-04-25 16:30:39,496] 1025 httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-25 16:31:24,807] 1025 httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-25 16:32:17,695] 1025 httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-25 16:33:12,547] 1025 httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-25 16:34:48,229] 1025 httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

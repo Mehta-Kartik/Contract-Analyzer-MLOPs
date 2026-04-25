@@ -1,0 +1,118 @@
+{
+  "query": "Explain me clause 2 3",
+  "normalized_query": "Explain me clause 2 3",
+  "contract_name": "loan-agreement-with-bank.docx",
+  "collection_name": "loan-agreement-with-bank_clauses",
+  "retrieval_mode": "semantic_fallback",
+  "retrieval_latency_sec": 1.7766283999662846,
+  "generation_latency_sec": 0.7223685000208206,
+  "total_query_latency_sec": 2.4989968999871053,
+  "retrieved_clause_ids": [
+    "3.ii",
+    "2",
+    "4",
+    "6",
+    "3"
+  ],
+  "expected_clause_ids": null,
+  "sources": [
+    {
+      "source_id": 1,
+      "id": "loan-agreement-with-bank.docx::subclause::3::ii",
+      "clause_number": "3",
+      "subclause_id": "ii",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.31560480594635
+    },
+    {
+      "source_id": 2,
+      "id": "loan-agreement-with-bank.docx::clause::2",
+      "clause_number": "2",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.671364665031433
+    },
+    {
+      "source_id": 3,
+      "id": "loan-agreement-with-bank.docx::clause::4",
+      "clause_number": "4",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.769046664237976
+    },
+    {
+      "source_id": 4,
+      "id": "loan-agreement-with-bank.docx::clause::6",
+      "clause_number": "6",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.7816236019134521
+    },
+    {
+      "source_id": 5,
+      "id": "loan-agreement-with-bank.docx::clause::3",
+      "clause_number": "3",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.7851853370666504
+    }
+  ],
+  "matches": [
+    {
+      "id": "loan-agreement-with-bank.docx::subclause::3::ii",
+      "document": "Clause 3.ii: usual commissions on other services, i.e. out station cheques, drafts, etc. with other usual; and (iii) Customary charges.",
+      "distance": 1.31560480594635,
+      "chunk_type": "subclause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "3",
+      "subclause_id": "ii",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::2",
+      "document": "The borrower shall pay interest on the said loan or advance at the rate of......... percent.......... on daily balance of said account which shall be debited in his said account on last working day of each English month and forming part of principal and carrying feature interest at said rate.\nIf above stated limit is not availed of by borrower for any reason whatsoever there remains a credit balance favouring the borrower, the borrower shall however remain liable for paying interest at the specified rate on Rs..................",
+      "distance": 1.671364665031433,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "2",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::4",
+      "document": "The Property situated at …………………………………….. bearing number……………………………….. is hereby mortgaged with bank for the purpose of security against this loan.\nThe whole loan is also to be grunted by the borrowed in its person capacity.",
+      "distance": 1.769046664237976,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "4",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::6",
+      "document": "On expiry of period stated in Para 5 above or at any moment later or earlier, the borrower shall pay or cause to be paid to bank per demand the balance then outstanding as owing to the bank per said cash credit account (including of interest and all other charges and expenses) as appearing from the books of the bank which the borrower has agreed to accept as sufficient and conclusive evidence as against him of the amount due from him and in the event of the said demand being neglected and/or not complied with, the bank shall realise the amount or amounts due through civil process along with all expenses and charges actually incurred.",
+      "distance": 1.7816236019134521,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "6",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::3",
+      "document": "That account in books of bank shall be final against borrower of the amount or amounts of the bank.\nIn addition to fix interest the borrower shall paying to the bank the following other charges also: (i) usual incidental charges every …… months;\n(ii) usual commissions on other services, i.e. out station cheques, drafts, etc. with other usual; and (iii) Customary charges.",
+      "distance": 1.7851853370666504,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "3",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    }
+  ],
+  "answer": "Based on the provided context, I will explain Clause 2 and Clause 3.\n\n**Clause 2:**\nThe borrower shall pay interest on the loan or advance at the rate of a certain percent on the daily balance of the account. The interest will be debited on the last working day of each English month. If there is a credit balance favoring the borrower, they will still be liable for paying interest on a specified amount (Rs.................).\n\n**Clause 3:**\nThere are two instances of Clause 3 in the provided context. \n\n**Clause 3 (Source 5):**\nIn addition to fixed interest, the borrower shall pay to the bank the following other charges:\n(i) usual incidental charges every certain months;\n(ii) usual commissions on other services, i.e. outstation cheques, drafts, etc. with other usual; and\n(iii) Customary charges.\n\n**Clause 3 (Source 3):** This is not a relevant instance of Clause 3 as it is actually Clause 4 in the provided context.\n\n**Clause 3 (Source 1):** This is not a relevant instance of Clause 3 as it is actually Clause 3.ii in the provided context."
+}

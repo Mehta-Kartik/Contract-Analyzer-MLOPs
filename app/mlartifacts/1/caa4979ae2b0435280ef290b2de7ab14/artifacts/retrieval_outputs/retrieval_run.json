@@ -1,0 +1,118 @@
+{
+  "query": "What is the document about",
+  "normalized_query": "What is the document about",
+  "contract_name": "loan-agreement-with-bank.docx",
+  "collection_name": "loan-agreement-with-bank_clauses",
+  "retrieval_mode": "semantic_query",
+  "retrieval_latency_sec": 1.356742599979043,
+  "generation_latency_sec": 0.6891286000027321,
+  "total_query_latency_sec": 2.045871199981775,
+  "retrieved_clause_ids": [
+    "4",
+    "3.ii",
+    "3",
+    "5",
+    "2"
+  ],
+  "expected_clause_ids": null,
+  "sources": [
+    {
+      "source_id": 1,
+      "id": "loan-agreement-with-bank.docx::clause::4",
+      "clause_number": "4",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.7038612365722656
+    },
+    {
+      "source_id": 2,
+      "id": "loan-agreement-with-bank.docx::subclause::3::ii",
+      "clause_number": "3",
+      "subclause_id": "ii",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.7490484714508057
+    },
+    {
+      "source_id": 3,
+      "id": "loan-agreement-with-bank.docx::clause::3",
+      "clause_number": "3",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.8011500835418701
+    },
+    {
+      "source_id": 4,
+      "id": "loan-agreement-with-bank.docx::clause::5",
+      "clause_number": "5",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.818451166152954
+    },
+    {
+      "source_id": 5,
+      "id": "loan-agreement-with-bank.docx::clause::2",
+      "clause_number": "2",
+      "subclause_id": "",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "source_file": "loan-agreement-with-bank.docx",
+      "distance": 1.820397138595581
+    }
+  ],
+  "matches": [
+    {
+      "id": "loan-agreement-with-bank.docx::clause::4",
+      "document": "The Property situated at …………………………………….. bearing number……………………………….. is hereby mortgaged with bank for the purpose of security against this loan.\nThe whole loan is also to be grunted by the borrowed in its person capacity.",
+      "distance": 1.7038612365722656,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "4",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::subclause::3::ii",
+      "document": "Clause 3.ii: usual commissions on other services, i.e. out station cheques, drafts, etc. with other usual; and (iii) Customary charges.",
+      "distance": 1.7490484714508057,
+      "chunk_type": "subclause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "3",
+      "subclause_id": "ii",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::3",
+      "document": "That account in books of bank shall be final against borrower of the amount or amounts of the bank.\nIn addition to fix interest the borrower shall paying to the bank the following other charges also: (i) usual incidental charges every …… months;\n(ii) usual commissions on other services, i.e. out station cheques, drafts, etc. with other usual; and (iii) Customary charges.",
+      "distance": 1.8011500835418701,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "3",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::5",
+      "document": "This agreement shall be enforceable for a period of one years from date hereof, unless otherwise increased or terminated by the bank.\nThe borrower has to apply for renewal one months advanced before the termination of this agreement .",
+      "distance": 1.818451166152954,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "5",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    },
+    {
+      "id": "loan-agreement-with-bank.docx::clause::2",
+      "document": "The borrower shall pay interest on the said loan or advance at the rate of......... percent.......... on daily balance of said account which shall be debited in his said account on last working day of each English month and forming part of principal and carrying feature interest at said rate.\nIf above stated limit is not availed of by borrower for any reason whatsoever there remains a credit balance favouring the borrower, the borrower shall however remain liable for paying interest at the specified rate on Rs..................",
+      "distance": 1.820397138595581,
+      "chunk_type": "clause",
+      "agreement_heading": "LOAN AGREEMENT WITH BANK",
+      "clause_number": "2",
+      "subclause_id": "",
+      "source_file": "loan-agreement-with-bank.docx"
+    }
+  ],
+  "answer": "The document is about a loan agreement between a borrower and a bank."
+}
